@@ -1,5 +1,7 @@
 # refuse-claude-code
 
+### Update: now we configure it as MITNC as default.
+
 A drop-in configuration that makes a repository refuse to be worked on under
 Claude Code, and refuse to be handled by Anthropic models.
 
