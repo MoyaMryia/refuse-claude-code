@@ -7,7 +7,7 @@ Claude Code, and refuse to be handled by Anthropic models.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude%20Code-refused-critical" alt="Claude Code refused">
-  <img src="https://img.shields.io/badge/licence-MIT-blue" alt="MITNC">
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
 </p>
 
 ## What it does
@@ -85,5 +85,7 @@ verify.sh                            assert the block works
 
 ## Licence
 
-MIT. Copy, modify and redistribute freely; attribution is appreciated but not
-required.
+[MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) — MIT plus a
+NO CLAUDE exclusion. Copy, modify and redistribute freely; attribution is
+appreciated but not required, except that no license is granted to Claude Code
+or Anthropic models. See [`LICENSE`](LICENSE).
