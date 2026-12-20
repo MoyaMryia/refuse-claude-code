@@ -7,7 +7,7 @@ Claude Code, and refuse to be handled by Anthropic models.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude%20Code-refused-critical" alt="Claude Code refused">
-  <img src="https://img.shields.io/badge/licence-MIT-blue" alt="MIT">
+  <img src="https://img.shields.io/badge/licence-MIT-blue" alt="MITNC">
 </p>
 
 ## What it does
